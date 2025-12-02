@@ -1,0 +1,49 @@
+.container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 320px;
+  margin: 12px auto;
+}
+
+.input {
+  width: 100%;
+  padding: 8px 40px 8px 12px; 
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.clearBtn,
+.eyeBtn {
+  position: absolute;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 2px;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.clearBtn:hover,
+.eyeBtn:hover {
+  opacity: 1;
+}
+
+.clearBtn {
+  right: 8px;
+}
+
+.eyeBtn {
+  right: 32px;
+}
